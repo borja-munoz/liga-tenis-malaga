@@ -944,6 +944,7 @@ season_id,player_name
 10,Carlos Gunson
 10,Carlos Marin
 10,Cesar Sotomayor
+10,César Henry
 10,Daniel Gusano
 10,Daniel Jimenez
 10,Daniel Martín
@@ -961,9 +962,11 @@ season_id,player_name
 10,Enrique Monereo
 10,Erik Ambrosius
 10,Esteban Benitez
+10,Esteban Benítez
 10,Fernando Andrés Parra
 10,Fernando Arias
 10,Francisco Lopez
+10,Francisco López
 10,Francisco Sanchez del Cura
 10,Germán Pacheco
 10,Gian Ungarelli
@@ -976,6 +979,7 @@ season_id,player_name
 10,Ismael Castillo
 10,Ismael Garre
 10,Istvan Simon
+10,Istvan Simón
 10,Jaime Crespi
 10,Jaime Govantes
 10,Jan Verheyen
@@ -991,16 +995,23 @@ season_id,player_name
 10,Johanna Helin
 10,Jonas Jones
 10,Jorge Martin
+10,Jorge Martín
 10,Jose Antonio Diaz
 10,Jose Cantero
 10,Jose Gajate
 10,Jose Ignacio Medina
 10,Josemi Ortiz
 10,José Alejandro Lopez
+10,José Cantero
+10,José Gajate
+10,José Ignacio Medina
 10,José Madrid
 10,José Sanchez Nieto
+10,José Sánchez Nieto
+10,Juan A. Tabernero
 10,Juan Alarcón
 10,Juan Andres Muñoz
+10,Juan Andrés Muñoz
 10,Juan Antonio Cantalejo
 10,Juan Antonio Tabernero
 10,Juan Pacheco
@@ -1009,6 +1020,7 @@ season_id,player_name
 10,Kiko Fernández
 10,Leo Ramos
 10,Lora Veselinova
+10,Lou Abado
 10,Louis Abado
 10,Luis Gil-Delgado
 10,Manuel Roca
@@ -1037,11 +1049,13 @@ season_id,player_name
 10,Pedro Podadera
 10,Raúl Rubio
 10,Renato Garcia
+10,Renato García
 10,Robert Frutos
 10,Roman Moret
 10,Roque Ballesteros
 10,Rustam Abduraufov
 10,Salvador Javier Zafra
+10,Santiago Del Rio
 10,Santiago del Rio
 10,Sebastián Roca
 10,Sepp Biermans
@@ -1052,3 +1066,4 @@ season_id,player_name
 10,Yeray Zafra
 10,Álvaro Corpas
 10,Ángel Poyato
+10,Óscar Pacheco
