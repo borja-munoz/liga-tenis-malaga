@@ -4822,55 +4822,55 @@ season_id,cycle_id,group,Puesto,Grupo Destino,Jugador,Puntos,Ganados,Perdidos,No
 10,2,24,4,G24,Navin Sangtani,3,1,0,,2,0,2,,,,2,,2
 10,2,24,5,G24,Javier González,2,0,2,,0,4,-4,,,,1,,1
 10,2,24,6,G24,Ornella Frattolillo,2,0,2,,0,4,-4,,,,1,,1
-10,3,1,1,G1,Jonas Jones,3,1,0,,2,1,1,,,,74,2,76
-10,3,1,2,G1,Nick Peters,3,1,0,,2,1,1,,,,73,,73
-10,3,1,3,G2,Marcos Gavassa,1,0,1,,1,2,-1,,,,72,,72
-10,3,1,4,G2,David Ocaña,1,0,1,,1,2,-1,,,,71,,71
-10,3,1,5,G3,David de Prado,,,,,,,,,,,70,,70
-10,3,2,1,G1,Adrián Mariscal,,,,,,,,,,,71,2,73
-10,3,2,2,G1,Leo Ramos,,,,,,,,,,,70,,70
-10,3,2,3,G2,Josemi Ortiz,,,,,,,,,,,69,,69
-10,3,2,4,G3,Neil Young,,,,,,,,,,,68,,68
-10,3,2,5,G4,Luis Gil-Delgado,,,,,,,,,,,67,,67
+10,3,1,1,G1,Nick Peters,7,2,1,,5,3,2,,,,74,2,76
+10,3,1,2,G1,Marcos Gavassa,7,2,1,,5,4,1,,,,73,,73
+10,3,1,3,G2,Jonas Jones,7,2,1,,5,4,1,,,,72,,72
+10,3,1,4,G2,David Ocaña,5,1,2,,4,5,-1,,,,71,,71
+10,3,1,5,G3,David de Prado,2,0,2,,1,4,-3,,,,70,,70
+10,3,2,1,G1,Leo Ramos,6,2,0,,4,1,3,,,,71,2,73
+10,3,2,2,G1,Neil Young,4,1,1,,3,2,1,,,,70,,70
+10,3,2,3,G2,Josemi Ortiz,4,1,1,,2,2,0,,,,69,,69
+10,3,2,4,G3,Adrián Mariscal,1,0,1,,0,2,-2,,,,68,,68
+10,3,2,5,G4,Luis Gil-Delgado,1,0,1,,0,2,-2,,,,67,,67
 10,3,3,1,G1,Miguel Ángel Vargas,,,,,,,,,,,68,2,70
 10,3,3,2,G2,Pedro Podadera,,,,,,,,,,,67,,67
 10,3,3,3,G3,Antonio Flores,,,,,,,,,,,66,,66
 10,3,3,4,G4,Diego Martín,,,,,,,,,,,65,,65
 10,3,3,5,G5,Alessandro Giannini,,,,,,,,,,,64,,64
 10,3,3,6,G5,Ismael Garre,Ausente,,,,,,,,,,64,,64
-10,3,4,1,G2,Javier López,,,,,,,,,,,65,2,67
-10,3,4,2,G3,Manuel de la Coba,,,,,,,,,,,64,,64
-10,3,4,3,G4,Renato García,,,,,,,,,,,63,,63
-10,3,4,4,G5,Lou Abado,,,,,,,,,,,62,,62
-10,3,4,5,G6,Sepp Biermans,,,,,,,,,,,61,,61
+10,3,4,1,G2,Manuel de la Coba,3,1,0,,2,0,2,,,,65,2,67
+10,3,4,2,G3,Sepp Biermans,3,1,0,,2,1,1,,,,64,,64
+10,3,4,3,G4,Javier López,1,0,1,,0,2,-2,,,,63,,63
+10,3,4,4,G5,Lou Abado,1,0,1,,1,2,-1,,,,62,,62
+10,3,4,5,G6,Renato García,,,,,,,,,,,61,,61
 10,3,4,6,G6,Ignacio Müller,,,,,,,,,,,61,,61
-10,3,5,1,G3,Enrique Monereo,,,,,,,,,,,62,2,64
-10,3,5,2,G4,Alberto Rivera,,,,,,,,,,,61,,61
-10,3,5,3,G5,Javier Feixas,,,,,,,,,,,60,,60
-10,3,5,4,G6,Óscar Pacheco,,,,,,,,,,,59,,59
-10,3,5,5,G7,José Gajate,,,,,,,,,,,58,,58
-10,3,5,6,G7,David Scholz,,,,,,,,,,,58,,58
-10,3,6,1,G4,Antonio Berrocal,,,,,,,,,,,59,2,61
-10,3,6,2,G5,Jaime Govantes,,,,,,,,,,,58,,58
-10,3,6,3,G6,Miguel Acevedo,,,,,,,,,,,57,,57
-10,3,6,4,G7,Pablo Ignacio Iglesias,,,,,,,,,,,56,,56
-10,3,6,5,G8,José Ignacio Medina,,,,,,,,,,,55,,55
+10,3,5,1,G3,Enrique Monereo,4,1,1,,3,2,1,,,,62,2,64
+10,3,5,2,G4,David Scholz,3,1,0,,2,0,2,,,,61,,61
+10,3,5,3,G5,Alberto Rivera,3,1,0,,2,1,1,,,,60,,60
+10,3,5,4,G6,Óscar Pacheco,1,0,1,,0,2,-2,,,,59,,59
+10,3,5,5,G7,José Gajate,1,0,1,,0,2,-2,,,,58,,58
+10,3,5,6,G7,Javier Feixas,,,,,,,,,,,58,,58
+10,3,6,1,G4,Jaime Govantes,7,2,1,,5,2,3,,,,59,2,61
+10,3,6,2,G5,Pablo Ignacio Iglesias,6,2,0,,4,2,2,,,,58,,58
+10,3,6,3,G6,Antonio Berrocal,4,1,1,,2,2,0,,,,57,,57
+10,3,6,4,G7,José Ignacio Medina,2,0,2,,0,4,-4,,,,56,,56
+10,3,6,5,G8,Miguel Acevedo,1,0,1,,1,2,-1,,,,55,,55
 10,3,7,1,G5,Juan A. Tabernero,7,2,1,,4,3,1,,,,56,2,58
 10,3,7,2,G6,Germán Pacheco,6,2,0,,4,0,4,,,,55,,55
 10,3,7,3,G7,Jarmo Juhani,2,0,2,,1,4,-3,,,,54,,54
 10,3,7,4,G8,Gustavo Rodriguez,1,0,1,,0,2,-2,,,,53,,53
 10,3,7,5,G9,Javier Ariño,,,,,,,,,,,52,,52
 10,3,7,6,G9,Olga Garcia,,,,,,,,,,,52,,52
-10,3,8,1,G6,Gunnar Kaup,4,1,1,,2,2,0,,,,53,2,55
-10,3,8,2,G7,Erik Ambrosius,3,1,0,,2,0,2,,,,52,,52
-10,3,8,3,G8,Javier Urbieta,3,1,0,,2,0,2,,,,51,,51
-10,3,8,4,G9,Eloy Díaz,1,0,1,,0,2,-2,,,,50,,50
-10,3,8,5,G10,Roman Moret,1,0,1,,0,2,-2,,,,49,,49
-10,3,9,1,G7,Juan Andrés Muñoz,3,1,0,,2,0,2,,,,50,2,52
-10,3,9,2,G8,Jorge Martín,1,0,1,,0,2,-2,,,,49,,49
-10,3,9,3,G9,Juan Alarcón,,,,,,,,,,,48,,48
-10,3,9,4,G10,Lora Veselinova,,,,,,,,,,,47,,47
-10,3,9,5,G11,Gian Ungarelli,,,,,,,,,,,46,,46
+10,3,8,1,G6,Gunnar Kaup,7,2,1,,4,2,2,,,,53,2,55
+10,3,8,2,G7,Eloy Díaz,7,2,1,,4,3,1,,,,52,,52
+10,3,8,3,G8,Erik Ambrosius,4,1,1,,3,2,1,,,,51,,51
+10,3,8,4,G9,Javier Urbieta,4,1,1,,2,2,0,,,,50,,50
+10,3,8,5,G10,Roman Moret,2,0,2,,0,4,-4,,,,49,,49
+10,3,9,1,G7,Lora Veselinova,4,1,1,,2,3,-1,,,,50,2,52
+10,3,9,2,G8,Juan Alarcón,3,1,0,,2,0,2,,,,49,,49
+10,3,9,3,G9,Juan Andrés Muñoz,3,1,0,,2,0,2,,,,48,,48
+10,3,9,4,G10,Gian Ungarelli,1,0,1,,1,2,-1,,,,47,,47
+10,3,9,5,G11,Jorge Martín,1,0,1,,0,2,-2,,,,46,,46
 10,3,9,6,G11,Borja Rosales,,,,,,,,,,,46,,46
 10,3,10,1,G8,Esteban Benítez,,,,,,,,,,,47,2,49
 10,3,10,2,G9,Carlos Marin,,,,,,,,,,,46,,46
@@ -4882,35 +4882,36 @@ season_id,cycle_id,group,Puesto,Grupo Destino,Jugador,Puntos,Ganados,Perdidos,No
 10,3,11,3,G11,Eduardo Ariza,,,,,,,,,,,42,,42
 10,3,11,4,G12,Carlos Gunson,,,,,,,,,,,41,,41
 10,3,11,5,G13,Victor Oliveira,,,,,,,,,,,40,,40
-10,3,12,1,G10,Marco Musso,,,,,,,,,,,41,2,43
-10,3,12,2,G11,Borja Muñoz,,,,,,,,,,,40,,40
-10,3,12,3,G12,Julio Pajares,,,,,,,,,,,39,,39
-10,3,12,4,G13,Juan Romero,,,,,,,,,,,38,,38
-10,3,12,5,G14,Eloy Martín,Ausente,,,,,,,,,,37,,37
-10,3,13,1,G11,Valeriano Serrano,,,,,,,,,,,38,2,40
-10,3,13,2,G12,Rustam Abduraufov,,,,,,,,,,,37,,37
-10,3,13,3,G13,Alberto Álvarez,,,,,,,,,,,36,,36
-10,3,13,4,G14,Adrián Gómez,,,,,,,,,,,35,,35
-10,3,13,5,G15,Carlos Batista,,,,,,,,,,,34,,34
-10,3,14,1,G12,Nicolás Iemolo,3,1,0,,2,0,2,,,,35,2,37
-10,3,14,2,G13,Santiago Del Rio,1,0,1,,0,2,-2,,,,34,,34
-10,3,14,3,G14,Jose Antonio Diaz,,,,,,,,,,,33,,33
+10,3,12,1,G10,Juan Romero,3,1,0,,2,1,1,,,,41,2,43
+10,3,12,2,G11,Julio Pajares,1,0,1,,1,2,-1,,,,40,,40
+10,3,12,3,G12,Marco Musso,,,,,,,,,,,39,,39
+10,3,12,4,G13,Borja Muñoz,,,,,,,,,,,38,,38
+10,3,12,5,G14,Carlos Ruz,,,,,,,,,,,37,,37
+10,3,12,6,G14,Eloy Martín,Ausente,,,,,,,,,,37,,37
+10,3,13,1,G11,Alberto Álvarez,6,2,0,,4,0,4,,,,38,2,40
+10,3,13,2,G12,Carlos Batista,3,1,0,,2,0,2,,,,37,,37
+10,3,13,3,G13,Rustam Abduraufov,2,0,2,,0,4,-4,,,,36,,36
+10,3,13,4,G14,Adrián Gómez,1,0,1,,0,2,-2,,,,35,,35
+10,3,13,5,G15,Valeriano Serrano,,,,,,,,,,,34,,34
+10,3,14,1,G12,Jose Antonio Diaz,6,2,0,,4,2,2,,,,35,2,37
+10,3,14,2,G13,Nicolás Iemolo,4,1,1,,3,2,1,,,,34,,34
+10,3,14,3,G14,Santiago Del Rio,2,0,2,,1,4,-3,,,,33,,33
 10,3,14,4,G15,Joaquín Almagro,,,,,,,,,,,32,,32
 10,3,14,5,G16,César Henry,,,,,,,,,,,31,,31
 10,3,15,1,G13,Kiko Fernández,3,1,0,,2,0,2,,,,32,2,34
-10,3,15,2,G14,Andrés García,1,0,1,,0,2,-2,,,,31,,31
-10,3,15,3,G15,Ángel Poyato,,,,,,,,,,,30,,30
+10,3,15,2,G14,Ángel Poyato,3,1,0,,2,1,1,,,,31,,31
+10,3,15,3,G15,Andrés García,2,0,2,,1,4,-3,,,,30,,30
 10,3,15,4,G16,Sebastián Roca,,,,,,,,,,,29,,29
 10,3,15,5,G17,Juan Antonio Cantalejo,,,,,,,,,,,28,,28
-10,3,16,1,G14,Ildefonso Delgado,,,,,,,,,,,29,2,31
-10,3,16,2,G15,Francisco López,,,,,,,,,,,28,,28
+10,3,16,1,G14,Francisco López,3,1,0,,2,0,2,,,,29,2,31
+10,3,16,2,G15,Ildefonso Delgado,1,0,1,,0,2,-2,,,,28,,28
 10,3,16,3,G16,Ismael Castillo,,,,,,,,,,,27,,27
 10,3,16,4,G17,Juan Pacheco,,,,,,,,,,,26,,26
 10,3,16,5,G18,Viktor Kachalin,,,,,,,,,,,25,,25
-10,3,17,1,G15,Nacho García,,,,,,,,,,,26,2,28
-10,3,17,2,G16,Oliver Villalba,,,,,,,,,,,25,,25
-10,3,17,3,G17,Ignacio Batallán,,,,,,,,,,,24,,24
-10,3,17,4,G18,Ignacio Zaccagnino,,,,,,,,,,,23,,23
+10,3,17,1,G15,Oliver Villalba,3,1,0,,2,1,1,,,,26,2,28
+10,3,17,2,G16,Ignacio Zaccagnino,1,0,1,,1,2,-1,,,,25,,25
+10,3,17,3,G17,Nacho García,,,,,,,,,,,24,,24
+10,3,17,4,G18,Ignacio Batallán,,,,,,,,,,,23,,23
 10,3,17,5,G19,Roque Ballesteros,,,,,,,,,,,22,,22
 10,3,18,1,G16,Daniel Jimenez,,,,,,,,,,,23,2,25
 10,3,18,2,G17,Fernando Arias,,,,,,,,,,,22,,22
@@ -4918,36 +4919,36 @@ season_id,cycle_id,group,Puesto,Grupo Destino,Jugador,Puntos,Ganados,Perdidos,No
 10,3,18,4,G19,José Sánchez Nieto,,,,,,,,,,,20,,20
 10,3,18,5,G20,Javier Zafra,,,,,,,,,,,19,,19
 10,3,19,1,G17,Yeray Zafra,3,1,0,,2,0,2,,,,20,2,22
-10,3,19,2,G18,Enrique Alviz,1,0,1,,0,2,-2,,,,19,,19
-10,3,19,3,G19,Alejandro Gil,,,,,,,,,,,18,,18
+10,3,19,2,G18,Alejandro Gil,3,1,0,,2,0,2,,,,19,,19
+10,3,19,3,G19,Enrique Alviz,2,0,2,,0,4,-4,,,,18,,18
 10,3,19,4,G20,Jaime Crespi,,,,,,,,,,,17,,17
-10,3,19,5,G21,Istvan Simón,,,,,,,,,,,16,,16
-10,3,20,1,G18,Nicolás Feller,3,1,0,,2,0,2,,,,17,2,19
-10,3,20,2,G19,Salvador Javier Zafra,1,0,1,,0,2,-2,,,,16,,16
-10,3,20,3,G20,Daniel Gusano,,,,,,,,,,,15,,15
-10,3,20,4,G21,Jan Verheyen,,,,,,,,,,,14,,14
+10,3,19,5,G21,Istvan Simón,Ausente,,,,,,,,,,16,,16
+10,3,20,1,G18,Nicolás Feller,6,2,0,,4,0,4,,,,17,2,19
+10,3,20,2,G19,Salvador Javier Zafra,4,1,1,,2,3,-1,,,,16,,16
+10,3,20,3,G20,Jan Verheyen,2,0,2,,1,4,-3,,,,15,,15
+10,3,20,4,G21,Daniel Gusano,,,,,,,,,,,14,,14
 10,3,20,5,G22,Daniel Martín,,,,,,,,,,,13,,13
 10,3,20,6,G22,Fernando Andrés Parra,,,,,,,,,,,13,,13
-10,3,21,1,G19,Rubén Nieto,3,1,0,,2,1,1,,,,14,2,16
-10,3,21,2,G20,Javier Lopez Fajardo,1,0,1,,1,2,-1,,,,13,,13
-10,3,21,3,G21,Raúl Rubio,,,,,,,,,,,12,,12
-10,3,21,4,G22,Antonio Troyano,,,,,,,,,,,11,,11
-10,3,21,5,G23,Francisco Sanchez del Cura,,,,,,,,,,,10,,10
-10,3,21,6,G23,José Madrid,,,,,,,,,,,10,,10
-10,3,22,1,G20,Álvaro Corpas,,,,,,,,,,,11,2,13
-10,3,22,2,G21,Gregorio Alonso,,,,,,,,,,,10,,10
-10,3,22,3,G22,Carlos Esteban,,,,,,,,,,,9,,9
-10,3,22,4,G23,Johanna Helin,,,,,,,,,,,8,,8
-10,3,22,5,G24,Paula García,,,,,,,,,,,7,,7
-10,3,22,6,G24,Alma Batista,,,,,,,,,,,7,,7
-10,3,23,1,G21,José Alejandro Lopez,,,,,,,,,,,8,2,10
-10,3,23,2,G22,Robert Frutos,,,,,,,,,,,7,,7
-10,3,23,3,G23,Paola Mateo,,,,,,,,,,,6,,6
-10,3,23,4,G24,Navin Sangtani,,,,,,,,,,,5,,5
-10,3,23,5,G24,Iker Tejedor,,,,,,,,,,,4,,4
-10,3,24,1,G22,Borja Martín,,,,,,,,,,,5,2,7
-10,3,24,2,G23,Javier González,,,,,,,,,,,4,,4
-10,3,24,3,G23,Maurizio Rainieri,,,,,,,,,,,3,,3
-10,3,24,4,G24,Ornella Frattolillo,,,,,,,,,,,2,,2
-10,3,24,5,G24,Esau Moreno,,,,,,,,,,,1,,1
-10,3,24,6,G24,Felipe Possenti,,,,,,,,,,,1,,1
+10,3,21,1,G19,Javier Lopez Fajardo,7,2,1,,5,2,3,,,,14,2,16
+10,3,21,2,G20,Rubén Nieto,4,1,1,,3,3,0,,,,13,,13
+10,3,21,3,G21,José Madrid,3,1,0,,2,1,1,,,,12,,12
+10,3,21,4,G22,Antonio Troyano,1,0,1,,0,2,-2,,,,11,,11
+10,3,21,5,G23,Raúl Rubio,1,0,1,,0,2,-2,,,,10,,10
+10,3,21,6,G23,Francisco Sanchez del Cura,,,,,,,,,,,10,,10
+10,3,22,1,G20,Johanna Helin,3,1,0,,2,0,2,,,,11,2,13
+10,3,22,2,G21,Gregorio Alonso,3,1,0,,2,0,2,,,,10,,10
+10,3,22,3,G22,Alma Batista,2,0,2,,0,4,-4,,,,9,,9
+10,3,22,4,G23,Álvaro Corpas,,,,,,,,,,,8,,8
+10,3,22,5,G24,Carlos Esteban,,,,,,,,,,,7,,7
+10,3,22,6,G24,Paula García,,,,,,,,,,,7,,7
+10,3,23,1,G21,Navin Sangtani,6,2,0,,4,1,3,,,,8,2,10
+10,3,23,2,G22,Iker Tejedor,4,1,1,,3,2,1,,,,7,,7
+10,3,23,3,G23,Robert Frutos,2,0,2,,0,4,-4,,,,6,,6
+10,3,23,4,G24,José Alejandro Lopez,,,,,,,,,,,5,,5
+10,3,23,5,G24,Paola Mateo,,,,,,,,,,,4,,4
+10,3,24,1,G22,Esau Moreno,3,1,0,,2,0,2,,,,5,2,7
+10,3,24,2,G23,Felipe Possenti,1,0,1,,0,2,-2,,,,4,,4
+10,3,24,3,G23,Borja Martín,,,,,,,,,,,3,,3
+10,3,24,4,G24,Javier González,,,,,,,,,,,2,,2
+10,3,24,5,G24,Maurizio Rainieri,,,,,,,,,,,1,,1
+10,3,24,6,G24,Ornella Frattolillo,,,,,,,,,,,1,,1
